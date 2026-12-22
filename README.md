@@ -18,7 +18,7 @@ A curated roadmap of challenges I aim to conquer over the next three months. Thi
 
 ### Week 1: Arrays, Hashing & Two Pointers
 - [x] **D1:** 1. Two Sum | 217. Contains Duplicate | 242. Valid Anagram
-- [ ] **D2:** 26. Remove Duplicates from Sorted Array | 283. Move Zeroes | 121. Best Time to Buy & Sell Stock
+- [X] **D2:** 26. Remove Duplicates from Sorted Array | 283. Move Zeroes | 121. Best Time to Buy & Sell Stock
 - [ ] **D3:** 169. Majority Element | 485. Max Consecutive Ones | 268. Missing Number
 - [ ] **D4:** 125. Valid Palindrome | 344. Reverse String | 167. Two Sum II
 - [ ] **D5:** 49. Group Anagrams | 347. Top K Frequent Elements | 128. Longest Consecutive Sequence
